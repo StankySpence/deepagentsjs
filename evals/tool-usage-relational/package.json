@@ -10,7 +10,7 @@
     "deepagents": "workspace:*",
     "langchain": "^1.2.34",
     "langsmith": "^0.5.4",
-    "vitest": "^4.0.18",
-    "zod": "^4.3.6"
+    "vitest": "^4.1.11",
+    "zod": "^4.6.6"
   }
 }
